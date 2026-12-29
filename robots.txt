@@ -16,4 +16,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://kathirvel-seo-specialist.github.io/sitemap.xml
