@@ -5,7 +5,7 @@
 ## Contact & Profiles
 - Email: kathirmba52@gmail.com
 - LinkedIn: https://www.linkedin.com/in/kathirvelrajendran
-- Portfolio: https://yourdomain.com/
+- Portfolio: https://kathirvel-seo-specialist.github.io/
 
 ## Verified Case Studies
 - **Marine Job Portal (Technical / JS SEO):** Scaled indexed URLs from ~10 to 1,000+ via pagination, internal linking, and JobPosting schema; ~40 organic leads/month and 300+ ChatGPT citations.
